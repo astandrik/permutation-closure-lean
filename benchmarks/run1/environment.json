@@ -1,0 +1,308 @@
+{
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "implementation": "CPython",
+  "system": "Darwin",
+  "machine": "arm64",
+  "release": "25.6.0",
+  "macos_version": "26.6.2",
+  "logical_cpus": 18,
+  "cpu": "Apple M5 Max",
+  "memory_bytes": "38654705664",
+  "nice": 10,
+  "pass_number": 1,
+  "source_sha256": {
+    "benchmark.py": "016b7ff345e2187f2d394e33aae1f16343f9071eb936970e747f0cc0aa86e3b9",
+    "closure_graph.py": "99eff57270f3adbfa4cd4b9891a9afba459f807f4091cc1d3e78449e0aa9f7b8",
+    "design.py": "2d9ff9a80eec11d2926340b0558d3d5bb5f29965a1360077b7e969f7b272ef06",
+    "inputs.json": "b54fd0ba4baddb9cc3144897deaebcf2fe2a64ceadcd5032891ed9dab4d5aae8"
+  },
+  "pythonhashseed_for_workers": "0",
+  "seed": 46638,
+  "sessions": 12,
+  "calibration_target_ns": 20000000,
+  "clock": {
+    "implementation": "mach_absolute_time()",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 4.166666666666667e-08
+  },
+  "formal_spec": "https://github.com/astandrik/permutation-closure-lean/tree/0f05d944f8a0837093a5b8edd244a15202a21f30",
+  "sessions_observed": [
+    {
+      "session": 0,
+      "start": {
+        "time_utc": "2026-12-12T08:00:36+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          5.4599609375,
+          5.6259765625,
+          5.58154296875
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:00:47+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          5.708984375,
+          5.67138671875,
+          5.59814453125
+        ]
+      }
+    },
+    {
+      "session": 1,
+      "start": {
+        "time_utc": "2026-12-12T08:00:47+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          5.708984375,
+          5.67138671875,
+          5.59814453125
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:00:58+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.0556640625,
+          5.75146484375,
+          5.62744140625
+        ]
+      }
+    },
+    {
+      "session": 2,
+      "start": {
+        "time_utc": "2026-12-12T08:00:58+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.0556640625,
+          5.75146484375,
+          5.62744140625
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:01:09+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.373046875,
+          5.82568359375,
+          5.65478515625
+        ]
+      }
+    },
+    {
+      "session": 3,
+      "start": {
+        "time_utc": "2026-12-12T08:01:09+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.373046875,
+          5.82568359375,
+          5.65478515625
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:01:21+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.46875,
+          5.86376953125,
+          5.67041015625
+        ]
+      }
+    },
+    {
+      "session": 4,
+      "start": {
+        "time_utc": "2026-12-12T08:01:21+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.46875,
+          5.86376953125,
+          5.67041015625
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:01:33+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.88134765625,
+          5.98388671875,
+          5.7158203125
+        ]
+      }
+    },
+    {
+      "session": 5,
+      "start": {
+        "time_utc": "2026-12-12T08:01:33+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.88134765625,
+          5.98388671875,
+          5.7158203125
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:01:44+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.82568359375,
+          6.00048828125,
+          5.724609375
+        ]
+      }
+    },
+    {
+      "session": 6,
+      "start": {
+        "time_utc": "2026-12-12T08:01:44+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.82568359375,
+          6.00048828125,
+          5.724609375
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:01:56+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          7.07275390625,
+          6.08154296875,
+          5.7568359375
+        ]
+      }
+    },
+    {
+      "session": 7,
+      "start": {
+        "time_utc": "2026-12-12T08:01:56+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          7.07275390625,
+          6.08154296875,
+          5.7568359375
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:02:08+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          7.06884765625,
+          6.12646484375,
+          5.77734375
+        ]
+      }
+    },
+    {
+      "session": 8,
+      "start": {
+        "time_utc": "2026-12-12T08:02:08+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          7.06884765625,
+          6.12646484375,
+          5.77734375
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:02:20+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.990234375,
+          6.138671875,
+          5.78515625
+        ]
+      }
+    },
+    {
+      "session": 9,
+      "start": {
+        "time_utc": "2026-12-12T08:02:20+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.990234375,
+          6.138671875,
+          5.78515625
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:02:31+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.82470703125,
+          6.13330078125,
+          5.787109375
+        ]
+      }
+    },
+    {
+      "session": 10,
+      "start": {
+        "time_utc": "2026-12-12T08:02:31+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.82470703125,
+          6.13330078125,
+          5.787109375
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:02:42+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          7.0849609375,
+          6.2109375,
+          5.818359375
+        ]
+      }
+    },
+    {
+      "session": 11,
+      "start": {
+        "time_utc": "2026-12-12T08:02:42+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          7.0849609375,
+          6.2109375,
+          5.818359375
+        ]
+      },
+      "end": {
+        "time_utc": "2026-12-12T08:02:53+00:00",
+        "power_source": "Now drawing from 'AC Power'",
+        "powermode": 0,
+        "load_average": [
+          6.90576171875,
+          6.21533203125,
+          5.8271484375
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "frozen_utc": "2026-12-12T08:00:26+00:00",
+  "input_provenance": "The 407 baseline sets are fixed, including 10 timed fixtures. Add two S8 controls, twelve diagonal S8 actions on repeated octets, and three single-cycle size controls. Original source and data hashes retained in the previous release.",
+  "scope": "Four explicit edge-set methods on 409 small inputs. Only the three point-based methods on the 15 larger inputs. Enumeration is timed on 12 small inputs. Time all 27 fixtures without pooling or dropping cases.",
+  "case_names": [
+    "empty8",
+    "swap8",
+    "diagonal4",
+    "independent4",
+    "cyclic4",
+    "symmetric4",
+    "cyclic6",
+    "symmetric6",
+    "cyclic8",
+    "symmetric8",
+    "blocks_8_j2",
+    "blocks_8_j3",
+    "blocks_32_j1",
+    "blocks_32_j2",
+    "blocks_32_j3",
+    "single_32_j1",
+    "blocks_128_j1",
+    "blocks_128_j2",
+    "blocks_128_j3",
+    "single_128_j1",
+    "blocks_512_j1",
+    "blocks_512_j2",
+    "blocks_512_j3",
+    "single_512_j1",
+    "blocks_4096_j1",
+    "blocks_4096_j2",
+    "blocks_4096_j3"
+  ],
+  "protocol": "Two serial runs, 12 fresh interpreters each, nice 10. Run 2 starts from a clean unpacking with a different shuffle and fresh calibration. Same AC supply and selected power mode for the two reported runs. Record the state at all session boundaries. No CPU pinning. Per-cell target 20 ms, at least one call. Measure through materialization, reading the size and release. Equality checks before and after each case are untimed.",
+  "orders": "Each four-method case gets 4 Latin-balanced orders per session (all 24 orders twice in 12 sessions). Three-method cases get all 6 orders per session. Different deterministic shuffles in the two runs.",
+  "aggregation": "Average per-call batch times by method, case, and session, then median and inclusive quartiles across 12 sessions per run. Ratios divide session means before aggregation. Keep wall and process CPU clocks. Retain all observations. Case rankings are descriptive.",
+  "primary_contrast": "For S8, same cycle then j=1,2,3 disjoint swaps. Test if redundant image unions widen UF minus DFS time by computing (UF3-DFS3)-(UF1-DFS1) within each session, in microseconds. Report median, inclusive quartiles and number positive per run. Report all three levels. A workload contrast, not an isolated cost per union.",
+  "secondary": "Repeat the controlled contrast for 32, 128, 512 and 4096 points in octets. Compare one cycle versus octets at j=1 for 32, 128 and 512. Check direct orbit traversal against the other methods on all eligible inputs and report reversals. Keep the two-method S8 historical row separate.",
+  "method_keys": [
+    "enum",
+    "components",
+    "union_find",
+    "orbits"
+  ],
+  "timed_batches_per_run": 5544,
+  "initial_environment": {
+    "time_utc": "2026-12-12T08:00:26+00:00",
+    "power_source": "Now drawing from 'AC Power'",
+    "powermode": 0,
+    "load_average": [
+      5.26025390625,
+      5.59619140625,
+      5.57080078125
+    ]
+  },
+  "source_sha256": {
+    "benchmark.py": "016b7ff345e2187f2d394e33aae1f16343f9071eb936970e747f0cc0aa86e3b9",
+    "closure_graph.py": "99eff57270f3adbfa4cd4b9891a9afba459f807f4091cc1d3e78449e0aa9f7b8",
+    "design.py": "2d9ff9a80eec11d2926340b0558d3d5bb5f29965a1360077b7e969f7b272ef06",
+    "inputs.json": "b54fd0ba4baddb9cc3144897deaebcf2fe2a64ceadcd5032891ed9dab4d5aae8"
+  }
+}

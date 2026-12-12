@@ -1,0 +1,5 @@
+# Keep the hashed source files and recorded CSV bytes stable across checkouts.
+* text eol=lf
+run*/observations.csv -text whitespace=cr-at-eol
+run*/sessions.csv -text whitespace=cr-at-eol
+*.zip binary

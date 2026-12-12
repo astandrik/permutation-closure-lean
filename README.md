@@ -97,6 +97,20 @@ version on `Fin n` for nonempty `M`, with multiplication rounds starting at `M`.
 Mathlib also states the orbit characterization for labelled Schreier graphs
 in `Quiver.SchreierGraph.reachable_iff`. [Mathlib source](https://github.com/leanprover-community/mathlib4/blob/v4.36.0/Mathlib/Combinatorics/Quiver/Schreier.lean#L283-L291)
 
+## Benchmark the closure graph
+
+The [Python benchmark](benchmarks/README.md) compares four ways to construct
+the same labelled edge set, including loops. Three generator sets give the
+same group $S_8$, the same 16 input edges and the same 36 output edges.
+The last generator changes how many redundant unions the algorithms encounter.
+
+From the repository root, replay the edge checks and the timing tables with
+the Python standard library.
+
+```sh
+python3 -B benchmarks/tables.py
+```
+
 ## Check the proof
 
 The project pins Lean and mathlib to v4.36.0. From the repository root,
