@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the software and specify the commit you used.
+  For the related preprint, see papers.bib.
+title: "Permutation closure graphs in Lean 4"
+type: software
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+repository-code: "https://github.com/astandrik/permutation-closure-lean"
+abstract: >-
+  Lean 4 formalization of the component structure of permutation closure graphs. The related preprint compares Python implementations against this specification.
+keywords:
+  - Lean 4
+  - permutation groups
+  - graph connectivity
+references:
+  - type: unpublished
+    title: "Same Graph, Different Costs. Computing permutation closure graphs in Python from a Lean specification"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    doi: "10.83249/97w7-ma06"
+    url: "https://www.alphaxiv.org/abs/2612.permutation-closure-graph-benchmark"
