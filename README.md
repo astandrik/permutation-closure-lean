@@ -97,6 +97,13 @@ version on `Fin n` for nonempty `M`, with multiplication rounds starting at `M`.
 Mathlib also states the orbit characterization for labelled Schreier graphs
 in `Quiver.SchreierGraph.reachable_iff`. [Mathlib source](https://github.com/leanprover-community/mathlib4/blob/v4.36.0/Mathlib/Combinatorics/Quiver/Schreier.lean#L283-L291)
 
+## Python benchmark and archived measurements
+
+The [Zenodo archive (DOI 10.5281/zenodo.25307515)](https://doi.org/10.5281/zenodo.25307515)
+contains the Lean specification, [four Python implementations and both timing runs](https://github.com/astandrik/permutation-closure-lean/tree/168873b1aabc4cf5eb61a4be6cdea61fc5e929c1/benchmarks)
+from commit `168873b1aabc`. The [preprint](https://doi.org/10.83249/97w7-ma06)
+describes the comparison. [BibTeX](papers.bib) includes separate entries for the software and the preprint.
+
 ## Check the proof
 
 The project pins Lean and mathlib to v4.36.0. From the repository root,

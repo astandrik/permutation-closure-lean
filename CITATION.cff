@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: >-
-  Please cite the software and specify the commit you used.
+  For the specification and the four-method benchmark, cite the archived version below.
+  For other versions, specify the commit you used.
   For the related preprint, see papers.bib.
 title: "Permutation closure graphs in Lean 4"
 type: software
@@ -15,6 +16,21 @@ keywords:
   - Lean 4
   - permutation groups
   - graph connectivity
+preferred-citation:
+  type: software
+  title: "Same Graph, Different Costs — Lean 4 specification, Python implementations and measurements"
+  authors:
+    - family-names: Standrik
+      given-names: Anton
+      orcid: "https://orcid.org/0009-0004-3091-4951"
+  version: "168873b1aabc"
+  date-released: "2026-12-12"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25307515"
+  url: "https://zenodo.org/records/25307515"
+  license: Apache-2.0
 references:
   - type: unpublished
     title: "Same Graph, Different Costs. Computing permutation closure graphs in Python from a Lean specification"
